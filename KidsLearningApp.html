@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+<title>تعالى نتعلم مع بعض</title>
+<style>
+:root{--blue:#2196f3;--dark:#06336d;--green:#44c34a;--orange:#ff8b19;--pink:#ff4f7d;--purple:#7c4dff;--card:#ffffff;--shadow:0 18px 38px rgba(0,43,91,.18)}
+*{box-sizing:border-box} body{margin:0;font-family:'Tahoma','Arial',sans-serif;background:#07295b;color:#08285a;overflow-x:hidden}.app{max-width:1200px;margin:0 auto;min-height:100vh;background:linear-gradient(#8ee0ff 0%,#baf5cd 42%,#fff3b8 100%);position:relative;overflow:hidden}.cloud{position:absolute;background:white;border-radius:50px;opacity:.78;filter:drop-shadow(0 6px 10px rgba(0,0,0,.06))}.c1{width:180px;height:55px;top:38px;left:115px}.c2{width:230px;height:70px;top:105px;right:340px}.c3{width:160px;height:48px;top:10px;right:50px}.hill{position:absolute;border-radius:50%;background:rgba(77,199,85,.38)}.h1{width:500px;height:300px;bottom:-120px;left:-120px}.h2{width:600px;height:300px;bottom:-130px;right:-130px}.screen{display:none;position:relative;z-index:2;padding:22px}.screen.active{display:block}.top{display:flex;align-items:center;justify-content:space-between;gap:14px}.title{text-align:center;flex:1}.title h1{margin:0;font-size:44px;color:#073577;text-shadow:0 4px 0 #fff}.title p{font-weight:900;font-size:22px;margin:8px;color:#073577}.title p span{color:#ff7a00}.roundBtn,.homeBtn{border:0;border-radius:25px;padding:14px 18px;background:linear-gradient(#55b8ff,#1689f2);color:white;font-weight:900;font-size:17px;box-shadow:0 7px 0 rgba(0,0,0,.15);cursor:pointer}.purple{background:linear-gradient(#a77bff,#6248e8)}.red{background:linear-gradient(#ff7b82,#f04359)}.profileCard{width:150px;background:#fff;border-radius:30px;padding:15px;text-align:center;box-shadow:var(--shadow);border:6px solid rgba(255,255,255,.7)}.avatar{width:86px;height:86px;border-radius:50%;background:#e7f8ff;display:flex;align-items:center;justify-content:center;font-size:48px;margin:auto;border:8px solid #f5fbff}.nameBadge{background:#ffd33d;border-radius:14px;padding:8px;margin:8px 0;font-size:24px;font-weight:900}.level{background:#2e68f1;color:white;border-radius:12px;padding:5px;font-weight:900}.stats{margin-top:12px;font-weight:900;font-size:18px;line-height:1.8}.hero{display:grid;grid-template-columns:160px 1fr 210px;gap:18px;margin-top:12px;align-items:start}.leftStats{background:#fff;border-radius:25px;box-shadow:var(--shadow);padding:15px;text-align:center}.welcome{background:rgba(255,255,255,.55);border:3px solid rgba(255,255,255,.75);border-radius:28px;padding:26px;text-align:center;min-height:130px;box-shadow:var(--shadow)}.welcome h2{font-size:32px;margin:0;color:#073577}.welcome p{font-size:18px;font-weight:900}.lion{font-size:120px;text-align:center;filter:drop-shadow(0 10px 8px rgba(0,0,0,.14))}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:22px}.card{min-height:150px;border-radius:26px;padding:16px;text-align:center;color:white;box-shadow:var(--shadow);border:3px solid rgba(255,255,255,.55);cursor:pointer;transition:.15s;position:relative;overflow:hidden}.card:hover{transform:translateY(-5px) scale(1.02)}.card h3{font-size:23px;margin:0 0 6px}.card .big{font-size:60px;font-weight:900;text-shadow:0 4px 4px rgba(0,0,0,.25)}.card .speaker{position:absolute;bottom:12px;left:14px;background:rgba(255,255,255,.26);border-radius:50%;padding:8px;font-size:24px}.green{background:linear-gradient(160deg,#5ed745,#16a32a)}.blue{background:linear-gradient(160deg,#57baff,#156be8)}.orange{background:linear-gradient(160deg,#ffad22,#ff7514)}.violet{background:linear-gradient(160deg,#a86cff,#6e36d9)}.rose{background:linear-gradient(160deg,#ff7095,#f72f65)}.teal{background:linear-gradient(160deg,#18c6b4,#087aa9)}.yellow{background:linear-gradient(160deg,#ffd84d,#ff9f13)}.navPreview{margin-top:24px}.sectionLabel{text-align:center;color:white;font-size:24px;font-weight:900;margin:16px 0;text-shadow:0 2px 2px rgba(0,0,0,.25)}.previewGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.mini{background:rgba(255,255,255,.92);border-radius:22px;padding:14px;min-height:190px;box-shadow:var(--shadow);border:2px solid #dbeeff}.mini h4{text-align:center;margin:0 0 8px;color:#073577}.miniItem{display:flex;align-items:center;justify-content:center;gap:16px;font-size:48px}.footer{display:flex;justify-content:center;gap:38px;color:white;font-weight:900;font-size:20px;margin:24px 0;text-shadow:0 2px 3px rgba(0,0,0,.45)}
+.setup{max-width:720px;margin:70px auto;background:rgba(255,255,255,.92);padding:28px;border-radius:35px;box-shadow:var(--shadow);text-align:center}.setup h1{font-size:44px;margin:0 0 10px}.setup input{width:90%;padding:16px;border-radius:18px;border:3px solid #d5edff;font-size:22px;text-align:center;font-weight:900}.avatarChoices{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:18px}.pick{width:68px;height:68px;border-radius:50%;border:4px solid white;background:#eef9ff;font-size:38px;cursor:pointer}.pick.selected{outline:5px solid #ffd43d}.start{font-size:25px;padding:18px 40px;background:linear-gradient(#54d45d,#1dab35);border:0;border-radius:22px;color:white;font-weight:900;box-shadow:0 8px 0 #16802a}
+.pageHead{display:flex;align-items:center;gap:15px;justify-content:space-between;background:rgba(255,255,255,.75);padding:12px 18px;border-radius:25px;margin-bottom:16px}.pageHead h2{font-size:34px;margin:0;color:#073577}.contentGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:14px}.learnCard{background:#fff;border-radius:22px;padding:14px;text-align:center;box-shadow:0 12px 24px rgba(4,43,83,.14);border:2px solid #dceeff;min-height:170px}.learnCard .emoji{font-size:56px}.learnCard .main{font-size:32px;font-weight:900;color:#0d3d8b}.learnCard .sub{font-size:17px;font-weight:900;color:#13823c;margin:4px}.learnCard button,.smallBtn{border:0;border-radius:16px;background:#2196f3;color:white;padding:10px 12px;font-weight:900;cursor:pointer;margin:3px}.songList{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}.song{background:white;border-radius:24px;padding:18px;box-shadow:var(--shadow);border:3px solid #e4f4ff}.song h3{font-size:24px;margin:4px 0}.song audio{width:100%;margin-top:10px}.gameBox{background:white;border-radius:26px;padding:22px;box-shadow:var(--shadow);text-align:center}.question{font-size:32px;font-weight:900;margin:18px}.options{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}.opt{min-width:95px;border:0;border-radius:18px;padding:15px;font-size:28px;font-weight:900;background:#eef7ff;box-shadow:0 6px 0 #bdddf7}.opt.good{background:#7ee36b}.opt.bad{background:#ff8d8d}.drawBox{background:white;border-radius:24px;padding:18px;box-shadow:var(--shadow)}canvas{background:#fff;border:4px dashed #83c8ff;border-radius:18px;touch-action:none;width:100%;height:250px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.tab{border:0;border-radius:16px;padding:10px 14px;font-weight:900;background:white;color:#0a3d80}.tab.active{background:#2196f3;color:white}.hidden{display:none!important}@media(max-width:900px){.cards{grid-template-columns:repeat(2,1fr)}.hero{grid-template-columns:1fr}.profileCard{width:100%;display:flex;align-items:center;justify-content:space-around}.previewGrid{grid-template-columns:1fr}.title h1{font-size:32px}.footer{font-size:15px;gap:10px;flex-wrap:wrap}.contentGrid{grid-template-columns:repeat(2,1fr)}}
+
+
+/* Mobile final tuning */
+html{height:100%;-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{min-height:100%;overscroll-behavior:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button,input,audio{font-family:inherit;max-width:100%}
+button{min-height:44px;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+input[type="text"],input[type="file"],#childName{font-size:16px}
+.app{width:100%;max-width:1200px;min-height:100svh;padding-bottom:env(safe-area-inset-bottom)}
+.song input[type="file"]{width:100%;display:block;margin-top:8px;direction:ltr;font-size:13px;background:#f5fbff;border:2px dashed #b9e0ff;border-radius:14px;padding:10px}
+.song audio{height:42px}
+.learnCard button,.smallBtn,.tab{min-height:44px}
+
+@media (max-width:700px){
+  body{background:#8ee0ff}
+  .app{min-height:100svh;border-radius:0;overflow-x:hidden}
+  .screen{padding:12px 10px 22px}
+  .cloud{opacity:.45;transform:scale(.7)}
+  .c1{left:-35px;top:18px}.c2{right:-60px;top:88px}.c3{right:16px;top:4px}
+  .h1{width:330px;height:190px;bottom:-70px;left:-120px}.h2{width:360px;height:190px;bottom:-75px;right:-130px}
+  .setup{margin:22px 8px;padding:20px 12px;border-radius:26px}
+  .setup h1{font-size:28px;line-height:1.35}.setup p{font-size:16px;font-weight:900}
+  .setup input{width:100%;padding:14px;font-size:18px}.avatarChoices{gap:8px;margin:14px 0}.pick{width:54px;height:54px;font-size:30px}
+  .start{width:100%;font-size:19px;padding:14px 18px;border-radius:18px}
+  .top{display:grid;grid-template-columns:1fr;gap:10px;text-align:center}
+  .top>div:first-child{order:3;display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+  .title{order:1}.title h1{font-size:29px;line-height:1.25;text-shadow:0 3px 0 #fff}.title p{font-size:16px;margin:4px}
+  .profileCard{order:2;width:100%;display:grid;grid-template-columns:64px 1fr 1fr;gap:8px;align-items:center;border-radius:22px;padding:9px;border-width:4px;text-align:center}
+  .profileCard .avatar{width:58px;height:58px;font-size:32px;border-width:5px}.nameBadge{font-size:18px;margin:0}.level{font-size:14px}.stats{grid-column:2/4;margin:0;font-size:14px;display:flex;justify-content:center;gap:12px;line-height:1.2}
+  .roundBtn,.homeBtn{font-size:14px;padding:10px 13px;border-radius:18px;box-shadow:0 5px 0 rgba(0,0,0,.12)}
+  .hero{grid-template-columns:1fr;gap:10px;margin-top:10px}.leftStats{display:none}.welcome{padding:15px;min-height:auto;border-radius:22px}.welcome h2{font-size:24px}.welcome p{font-size:15px;margin:6px}.lion{font-size:68px;line-height:1}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}.card{min-height:118px;border-radius:20px;padding:12px 8px}.card:hover{transform:none}.card h3{font-size:16px;line-height:1.25}.card .big{font-size:45px}.card .speaker{font-size:17px;padding:6px;bottom:8px;left:8px}
+  .navPreview{display:none}.footer{font-size:13px;gap:8px;margin:14px 0;line-height:1.8}
+  .pageHead{position:sticky;top:0;z-index:5;margin:-6px -4px 12px;padding:9px;background:rgba(255,255,255,.92);border-radius:0 0 20px 20px;box-shadow:0 8px 18px rgba(0,43,91,.12)}
+  .pageHead h2{font-size:23px;text-align:center;line-height:1.2}.pageHead .homeBtn{font-size:13px;padding:9px 10px;white-space:nowrap}
+  .contentGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.learnCard{min-height:150px;border-radius:18px;padding:10px}.learnCard .emoji{font-size:44px}.learnCard .main{font-size:25px}.learnCard .sub{font-size:14px}.learnCard button{font-size:13px;padding:8px 9px;border-radius:13px}
+  .gameBox,.drawBox{padding:14px;border-radius:20px}.gameBox h2{font-size:22px}.question{font-size:23px;margin:12px 0}.opt{min-width:78px;font-size:22px;padding:12px;border-radius:15px}
+  .tabs{overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px}.tab{white-space:nowrap;font-size:13px;padding:9px 12px}
+  .songList{grid-template-columns:1fr;gap:12px}.song{border-radius:20px;padding:13px}.song h3{font-size:20px}.song input[type="text"]{font-size:16px;padding:12px}.song audio{height:44px}
+  canvas{height:230px}
+}
+
+@media (max-width:380px){
+  .cards{gap:8px}.card{min-height:108px}.card h3{font-size:14px}.card .big{font-size:39px}
+  .contentGrid{gap:8px}.learnCard .main{font-size:22px}.learnCard .emoji{font-size:38px}
+  .pageHead h2{font-size:20px}.roundBtn,.homeBtn{font-size:12px}
+}
+
+@media (orientation:landscape) and (max-height:520px){
+  .setup{margin:10px auto}.cards{grid-template-columns:repeat(4,1fr)}.card{min-height:98px}.card .big{font-size:36px}.hero{display:none}.footer,.navPreview{display:none}
+}
+
+</style>
+</head>
+<body><div class="app"><div class="cloud c1"></div><div class="cloud c2"></div><div class="cloud c3"></div><div class="hill h1"></div><div class="hill h2"></div>
+<section id="setup" class="screen active"><div class="setup"><h1>🌟 تعالى نتعلم مع بعض 🌟</h1><p>اكتب اسم الطفل واختار صورة</p><input id="childName" placeholder="اسم الطفل" value="أحمد"><div class="avatarChoices" id="avatars"></div><button class="start" onclick="startApp()">ابدأ التعلم 🚀</button></div></section>
+<section id="home" class="screen"><div class="top"><div><button class="roundBtn purple" onclick="openPage('settings')">⚙️ الإعدادات</button> <button class="roundBtn red" onclick="openPage('parent')">👨‍👩‍👧 للأب</button></div><div class="title"><h1>تعالى نتعلم مع بعض</h1><p>تعلم واستمتع في <span>عالم المعرفة</span></p></div><div class="profileCard"><div class="avatar" id="homeAvatar">👦</div><div class="nameBadge" id="homeName">أحمد</div><div class="level">المستوى <span id="levelNum">1</span></div><div class="stats"><div><span id="points">0</span> ⭐ نقاط</div><div><span id="achievements">0</span> 🏆 إنجازات</div></div></div></div>
+<div class="hero"><div class="leftStats"><b>محتوى النسخة النهائية</b><p>حروف • أرقام • حيوانات • فواكه • خضار • ألوان • ألعاب • أغاني</p></div><div class="welcome"><h2>مرحباً يا بطل! 🎉</h2><p>اختار القسم وابدأ التعلم</p><div class="lion">🦁</div></div><div></div></div>
+<div class="cards">
+<div class="card green" onclick="openPage('arabic')"><h3>الحروف العربية</h3><div class="big">أ</div><span class="speaker">🔊</span></div>
+<div class="card blue" onclick="openPage('english')"><h3>الحروف الإنجليزية</h3><div class="big">A</div><span class="speaker">🔊</span></div>
+<div class="card orange" onclick="openPage('numbers')"><h3>الأرقام</h3><div class="big">123</div><span class="speaker">🔊</span></div>
+<div class="card violet" onclick="openPage('animals')"><h3>الحيوانات</h3><div class="big">🐘</div><span class="speaker">🐾</span></div>
+<div class="card rose" onclick="openPage('fruits')"><h3>الفواكه</h3><div class="big">🍎</div><span class="speaker">🔊</span></div>
+<div class="card green" onclick="openPage('vegetables')"><h3>الخضروات</h3><div class="big">🥕</div><span class="speaker">🔊</span></div>
+<div class="card teal" onclick="openPage('colors')"><h3>الألوان والأشكال</h3><div class="big">🔺</div><span class="speaker">🔊</span></div>
+<div class="card yellow" onclick="openPage('games')"><h3>الألعاب والاختبار</h3><div class="big">🎮</div><span class="speaker">✅</span></div>
+<div class="card orange" onclick="openPage('songs')"><h3>أغاني الأطفال</h3><div class="big">🎵</div><span class="speaker">▶️</span></div>
+<div class="card violet" onclick="openPage('writing')"><h3>تدريب الكتابة</h3><div class="big">✏️</div><span class="speaker">🖍️</span></div>
+<div class="card blue" onclick="openPage('quiz')"><h3>اختبار شامل</h3><div class="big">📋</div><span class="speaker">⭐</span></div>
+<div class="card green" onclick="openPage('voice')"><h3>استوديو الصوت</h3><div class="big">🎙️</div><span class="speaker">🇪🇬</span></div>
+</div>
+<div class="navPreview"><div class="sectionLabel">نماذج من صفحات البرنامج</div><div class="previewGrid"><div class="mini"><h4>الحروف العربية</h4><div class="miniItem">🦁 <b>أ</b></div></div><div class="mini"><h4>الحروف الإنجليزية</h4><div class="miniItem">🍎 <b>A</b></div></div><div class="mini"><h4>الحيوانات</h4><div class="miniItem">🐘 <b>فيل</b></div></div></div></div><div class="footer"><span>🔊 أصوات واضحة</span><span>📶 يعمل بدون إنترنت</span><span>🛡️ آمن للأطفال</span><span>😊 واجهة سهلة</span></div></section>
+<section id="page" class="screen"><div class="pageHead"><button class="homeBtn" onclick="openPage('home')">🏠 الرئيسية</button><h2 id="pageTitle">القسم</h2><button class="homeBtn" onclick="speakEgyptian('اختار حاجة واتعلم يا بطل')">🔊 اسمع</button></div><div id="pageBody"></div></section>
+</div>
+<script>
+const avatars=['👦','👧','🐰','🐱','🦁','🐼','🐥','🦊'];let selectedAvatar='👦';let state={name:'أحمد',points:0,ach:0,level:1};
+const $=id=>document.getElementById(id);function init(){avatars.forEach(a=>{let b=document.createElement('button');b.className='pick'+(a==selectedAvatar?' selected':'');b.textContent=a;b.onclick=()=>{selectedAvatar=a;document.querySelectorAll('.pick').forEach(x=>x.classList.remove('selected'));b.classList.add('selected')};$('avatars').appendChild(b)});load()}init();
+function load(){try{let s=JSON.parse(localStorage.getItem('kidsState')||'{}');Object.assign(state,s)}catch(e){}}function save(){localStorage.setItem('kidsState',JSON.stringify(state))}function addPoint(n=5){state.points+=n;state.level=Math.max(1,Math.floor(state.points/100)+1);$('points').textContent=state.points;$('levelNum').textContent=state.level;save()}
+function startApp(){state.name=$('childName').value.trim()||'بطل';$('homeName').textContent=state.name;$('homeAvatar').textContent=selectedAvatar;$('setup').classList.remove('active');$('home').classList.add('active');updateStats();speakEgyptian('أهلا يا '+state.name+'، يلا نتعلم مع بعض')}
+function updateStats(){$('points').textContent=state.points;$('achievements').textContent=state.ach;$('levelNum').textContent=state.level}
+function openPage(name){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active')); if(name==='home'){$('home').classList.add('active');return} $('page').classList.add('active');renderPage(name)}
+function voices(){return speechSynthesis.getVoices()}function pickVoice(lang){let vs=voices();let ar=vs.find(v=>/ar-EG/i.test(v.lang))||vs.find(v=>/^ar/i.test(v.lang));let en=vs.find(v=>/en-US/i.test(v.lang))||vs.find(v=>/^en/i.test(v.lang));return lang==='en'?en:ar}
+function speak(text,lang='ar',rate=.78,pitch=1.05){speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(text);u.lang=lang==='en'?'en-US':'ar-EG';u.rate=rate;u.pitch=pitch;let v=pickVoice(lang);if(v)u.voice=v;speechSynthesis.speak(u)}
+function speakEgyptian(word){const map={'أسد':'ده أسد','بطة':'دي بطة','تفاحة':'دي تفاحة','فيل':'ده فيل','قطة':'دي قطة','كلب':'ده كلب','حصان':'ده حصان','بقرة':'دي بقرة','جزر':'ده جزر','طماطم':'دي طماطم','أحمر':'ده لون أحمر','أزرق':'ده لون أزرق'};speak(map[word]||word,'ar',.76,1.04)}
+function animalSound(type){let ctx=new(window.AudioContext||window.webkitAudioContext)(), o=ctx.createOscillator(), g=ctx.createGain();o.connect(g);g.connect(ctx.destination);let now=ctx.currentTime;let f={lion:120,cow:95,cat:650,dog:260,horse:380,duck:500,elephant:70,bird:900,monkey:450,sheep:180}[type]||300;o.frequency.setValueAtTime(f,now);o.frequency.exponentialRampToValueAtTime(f*1.5,now+.2);o.frequency.exponentialRampToValueAtTime(f*.8,now+.5);g.gain.setValueAtTime(.001,now);g.gain.linearRampToValueAtTime(.25,now+.04);g.gain.exponentialRampToValueAtTime(.001,now+.7);o.type=type==='bird'?'sine':'sawtooth';o.start(now);o.stop(now+.75)}
+const arabic='أ ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن هـ و ي'.split(' ');
+const arabicWords=['أسد','بطة','تفاحة','ثعلب','جمل','حصان','خروف','دب','ذئب','رمان','زرافة','سمكة','شمس','صقر','ضفدع','طاووس','ظرف','عصفور','غزال','فيل','قرد','كتاب','ليمون','موز','نحلة','هرم','وردة','يد'];
+const emojis=['🦁','🦆','🍎','🦊','🐪','🐴','🐑','🐻','🐺','🍎','🦒','🐟','☀️','🦅','🐸','🦚','✉️','🐦','🦌','🐘','🐒','📚','🍋','🍌','🐝','🔺','🌹','✋'];
+const english='ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');const enWords=['Apple','Ball','Cat','Dog','Elephant','Fish','Grapes','House','Ice cream','Juice','Kite','Lion','Monkey','Nest','Orange','Panda','Queen','Rabbit','Sun','Tiger','Umbrella','Violin','Water','X-ray','Yo-yo','Zebra'];const enEm=['🍎','⚽','🐱','🐶','🐘','🐟','🍇','🏠','🍦','🧃','🪁','🦁','🐒','🪺','🍊','🐼','👑','🐰','☀️','🐯','☂️','🎻','💧','🩻','🪀','🦓'];
+const animals=[['أسد','Lion','🦁','lion'],['فيل','Elephant','🐘','elephant'],['قطة','Cat','🐱','cat'],['كلب','Dog','🐶','dog'],['بقرة','Cow','🐄','cow'],['حصان','Horse','🐴','horse'],['حمار','Donkey','🫏','horse'],['خروف','Sheep','🐑','sheep'],['ماعز','Goat','🐐','sheep'],['بطة','Duck','🦆','duck'],['ديك','Rooster','🐓','bird'],['دجاجة','Chicken','🐔','bird'],['قرد','Monkey','🐒','monkey'],['زرافة','Giraffe','🦒','lion'],['نمر','Tiger','🐯','lion'],['دب','Bear','🐻','lion'],['أرنب','Rabbit','🐰','cat'],['ثعلب','Fox','🦊','dog'],['ذئب','Wolf','🐺','dog'],['جمل','Camel','🐪','horse'],['باندا','Panda','🐼','cat'],['ضفدع','Frog','🐸','duck'],['سمكة','Fish','🐟','bird'],['دولفين','Dolphin','🐬','bird'],['حوت','Whale','🐋','elephant'],['قرش','Shark','🦈','lion'],['سلحفاة','Turtle','🐢','cat'],['تمساح','Crocodile','🐊','lion'],['ببغاء','Parrot','🦜','bird'],['عصفور','Bird','🐦','bird']];
+const fruits=[['تفاح','Apple','🍎'],['موز','Banana','🍌'],['برتقال','Orange','🍊'],['عنب','Grapes','🍇'],['فراولة','Strawberry','🍓'],['بطيخ','Watermelon','🍉'],['مانجو','Mango','🥭'],['أناناس','Pineapple','🍍'],['ليمون','Lemon','🍋'],['خوخ','Peach','🍑'],['كرز','Cherry','🍒'],['كمثرى','Pear','🍐'],['كيوي','Kiwi','🥝'],['جوز هند','Coconut','🥥'],['أفوكادو','Avocado','🥑'],['رمان','Pomegranate','🍎'],['تين','Fig','🍈'],['تمر','Dates','🌴'],['شمام','Melon','🍈'],['توت','Blueberry','🫐']];
+const vegetables=[['طماطم','Tomato','🍅'],['خيار','Cucumber','🥒'],['جزر','Carrot','🥕'],['بطاطس','Potato','🥔'],['بصل','Onion','🧅'],['ثوم','Garlic','🧄'],['فلفل','Pepper','🫑'],['باذنجان','Eggplant','🍆'],['ذرة','Corn','🌽'],['خس','Lettuce','🥬'],['بروكلي','Broccoli','🥦'],['سبانخ','Spinach','🥬'],['كوسة','Zucchini','🥒'],['بازلاء','Peas','🟢'],['كرنب','Cabbage','🥬'],['فاصوليا','Beans','🫘'],['قرع','Pumpkin','🎃'],['فجل','Radish','🥗'],['عيش الغراب','Mushroom','🍄'],['بطاطا','Sweet potato','🍠']];
+const colors=[['أحمر','Red','🔴'],['أزرق','Blue','🔵'],['أخضر','Green','🟢'],['أصفر','Yellow','🟡'],['برتقالي','Orange','🟠'],['بنفسجي','Purple','🟣'],['أسود','Black','⚫'],['أبيض','White','⚪'],['بني','Brown','🟤'],['وردي','Pink','🌸'],['دائرة','Circle','⭕'],['مربع','Square','🟦'],['مثلث','Triangle','🔺'],['نجمة','Star','⭐'],['قلب','Heart','❤️'],['مستطيل','Rectangle','▭']];
+function card(item,type){let [ar,en,emo]=item;return `<div class="learnCard"><div class="emoji">${emo}</div><div class="main">${ar}</div><div class="sub">${en||''}</div><button onclick="speakEgyptian('${ar}')">عربي 🇪🇬</button>${en?`<button onclick="speak('${en}','en',.72,1)">English</button>`:''}</div>`}
+function grid(items,type){return `<div class="contentGrid">${items.map(x=>card(x,type)).join('')}</div>`}
+function renderPage(name){let title='',body=''; if(name==='arabic'){title='الحروف العربية';body='<div class="contentGrid">'+arabic.map((l,i)=>`<div class="learnCard"><div class="emoji">${emojis[i]}</div><div class="main">${l}</div><div class="sub">${arabicWords[i]}</div><button onclick="speakEgyptian('${arabicWords[i]}')">اسمع مصري</button><button onclick="addPoint(2)">حفظت ⭐</button></div>`).join('')+'</div>'}
+else if(name==='english'){title='الحروف الإنجليزية';body='<div class="contentGrid">'+english.map((l,i)=>`<div class="learnCard"><div class="emoji">${enEm[i]}</div><div class="main">${l}</div><div class="sub">${enWords[i]}</div><button onclick="speak('${l}. ${enWords[i]}','en',.68,1)">Listen</button><button onclick="addPoint(2)">⭐</button></div>`).join('')+'</div>'}
+else if(name==='numbers'){title='الأرقام';body='<div class="contentGrid">'+Array.from({length:101},(_,i)=>`<div class="learnCard"><div class="emoji">${'🍎'.repeat(Math.min(i,8))}</div><div class="main">${i}</div><div class="sub">${i}</div><button onclick="speak('${i}','ar',.72,1)">عربي</button><button onclick="speak('${i}','en',.65,1)">English</button></div>`).join('')+'</div>'}
+else if(name==='animals'){title='الحيوانات';body='<div class="gameBox" style="margin-bottom:14px"><b>تم حذف زر صوت الحيوان لأن الأصوات غير حقيقية. الموجود الآن: الاسم العربي، الاسم الإنجليزي، والنطق فقط.</b></div>'+grid(animals)} else if(name==='fruits'){title='الفواكه';body=grid(fruits)} else if(name==='vegetables'){title='الخضروات';body=grid(vegetables)} else if(name==='colors'){title='الألوان والأشكال';body=grid(colors)}
+else if(name==='songs'){title='أغاني الأطفال';body=`<div class="gameBox" style="margin-bottom:16px"><h2>🎵 أغاني الأطفال</h2><button class="start" style="font-size:20px;padding:14px 28px" onclick="addSongCard()">➕ إضافة أغنية</button></div><div id="songsContainer" class="songList"></div>`;setTimeout(()=>{if(!window.songCounter) window.songCounter=0; addSongCard();},0)}
+else if(name==='games'){title='الألعاب التعليمية';body=`<div class="tabs"><button class="tab active" onclick="game('letters')">لعبة الحروف</button><button class="tab" onclick="game('animals')">لعبة الحيوانات</button><button class="tab" onclick="game('numbers')">لعبة الأرقام</button></div><div id="gameArea" class="gameBox"></div>`;setTimeout(()=>game('letters'),50)}
+else if(name==='quiz'){title='اختبار شامل';body=`<div class="gameBox"><h2>اختبار سريع</h2><div id="quizArea"></div><button class="smallBtn" onclick="newQuiz()">سؤال جديد</button></div>`;setTimeout(newQuiz,50)}
+else if(name==='writing'){title='تدريب الكتابة';body=`<div class="drawBox"><h2>اكتب الحرف بإيدك</h2><canvas id="draw"></canvas><br><button class="smallBtn" onclick="clearCanvas()">مسح</button><button class="smallBtn" onclick="addPoint(5);speakEgyptian('برافو يا بطل')">خلصت ⭐</button></div>`;setTimeout(initCanvas,50)}
+else if(name==='voice'){title='استوديو الصوت المصري';body=`<div class="gameBox"><h2>سجل صوت مصري حقيقي</h2><p>استخدم تسجيلك بدل الصوت الآلي للكلمات المهمة.</p><input id="voiceWord" placeholder="اكتب الكلمة"><button class="smallBtn" onclick="speakEgyptian(document.getElementById('voiceWord').value||'أهلا يا بطل')">تجربة النطق</button><p>ملاحظة: المتصفح قد لا يحتوي صوت عامية مصري طبيعي، التسجيل هو أفضل حل للصوت الحقيقي.</p></div>`}
+else if(name==='settings'){title='الإعدادات';body=`<div class="gameBox"><h2>إعدادات الصوت</h2><button class="smallBtn" onclick="speakEgyptian('أهلا يا بطل، يلا نتعلم مع بعض')">تجربة عربي مصري</button><button class="smallBtn" onclick="speak('Hello champion, let us learn together','en',.65,1)">Test English</button><button class="smallBtn" onclick="state.points=0;state.ach=0;state.level=1;save();updateStats()">تصفير النقاط</button></div>`}
+else if(name==='parent'){title='متابعة الأب';body=`<div class="gameBox"><h2>تقرير سريع</h2><p>النقاط: ${state.points}</p><p>المستوى: ${state.level}</p><p>كل الأقسام متاحة من الشاشة الرئيسية.</p></div>`}
+$('pageTitle').textContent=title;$('pageBody').innerHTML=body;}
+window.songCounter=0;
+function addSongCard(){
+  const box=$('songsContainer');
+  if(!box) return;
+  window.songCounter=(window.songCounter||0)+1;
+  const n=window.songCounter;
+  const id='customAudio'+n;
+  const imgId='songImg'+n;
+  const card=document.createElement('div');
+  card.className='song';
+  card.innerHTML=`
+    <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap">
+      <div id="${imgId}" style="width:92px;height:92px;border-radius:22px;background:#eef8ff;display:flex;align-items:center;justify-content:center;font-size:44px;border:3px solid #dceeff;overflow:hidden">🎵</div>
+      <div style="flex:1;min-width:210px">
+        <h3>🎵 أغنية ${n}</h3>
+        <input type="text" placeholder="اكتب اسم الأغنية" oninput="renameSong(this)" style="width:100%;padding:10px;border-radius:14px;border:2px solid #dceeff;font-weight:900;margin:5px 0">
+        <label style="font-weight:900">صورة الأغنية:</label>
+        <input type="file" accept="image/*" capture="environment" onchange="loadSongImage(event,'${imgId}')">
+      </div>
+    </div>
+    <div style="margin-top:12px"><label style="font-weight:900">ملف الصوت MP3 / WEBA:</label><input type="file" accept="audio/*" onchange="loadSong(event,'${id}',this)"></div>
+    <audio id="${id}" controls style="width:100%;margin-top:10px"></audio>
+    <button class="smallBtn" style="background:#f44336" onclick="removeSong(this)">🗑️ حذف</button>`;
+  box.appendChild(card);
+}
+function renameSong(input){
+  const song=input.closest('.song');
+  const h=song?song.querySelector('h3'):null;
+  if(h) h.textContent='🎵 '+(input.value.trim()||'أغنية');
+}
+function loadSongImage(e,imgId){
+  const f=e.target.files[0], box=$(imgId);
+  if(f&&box){
+    if(box.dataset.url) URL.revokeObjectURL(box.dataset.url);
+    const url=URL.createObjectURL(f);
+    box.dataset.url=url;
+    box.innerHTML=`<img src="${url}" style="width:100%;height:100%;object-fit:cover">`;
+  }
+}
+function removeSong(btn){
+  const song=btn.closest('.song');
+  if(!song) return;
+  song.querySelectorAll('[data-url]').forEach(el=>URL.revokeObjectURL(el.dataset.url));
+  song.remove();
+}
+function loadSong(e,id,input){
+  let f=e.target.files[0];
+  if(f&&$(id)){
+    if($(id).dataset.url) URL.revokeObjectURL($(id).dataset.url);
+    const url=URL.createObjectURL(f);
+    $(id).dataset.url=url;
+    $(id).src=url;
+    const song=input&&input.closest('.song');
+    const nameInput=song?song.querySelector('input[type="text"]'):null;
+    const title=song?song.querySelector('h3'):null;
+    if(title && nameInput && !nameInput.value.trim()) title.textContent='🎵 '+f.name.replace(/\.[^/.]+$/,'');
+    $(id).play().catch(()=>{});
+  }
+}
+function game(type){let area=$('gameArea');if(!area)return;let q,opts,ans;if(type==='letters'){let i=Math.floor(Math.random()*arabic.length);q=`اختار حرف كلمة ${arabicWords[i]}`;ans=arabic[i];opts=[ans,arabic[(i+3)%arabic.length],arabic[(i+8)%arabic.length]]}else if(type==='animals'){let i=Math.floor(Math.random()*animals.length);q=`اختار الحيوان: ${animals[i][0]}`;ans=animals[i][2];opts=[ans,animals[(i+4)%animals.length][2],animals[(i+9)%animals.length][2]]}else{let n=Math.floor(Math.random()*10)+1;q=`اختار الرقم ${n}`;ans=String(n);opts=[ans,String((n+2)%10),String((n+5)%10)]}opts.sort(()=>Math.random()-.5);area.innerHTML=`<div class="question">${q}</div><div class="options">${opts.map(o=>`<button class="opt" onclick="check(this,'${o}','${ans}')">${o}</button>`).join('')}</div>`}
+function check(btn,o,ans){if(o==ans){btn.classList.add('good');addPoint(10);speakEgyptian('برافو إجابة صحيحة')}else{btn.classList.add('bad');speakEgyptian('حاول تاني يا بطل')}}
+function newQuiz(){let all=[...animals,...fruits,...vegetables];let i=Math.floor(Math.random()*all.length), item=all[i];let opts=[item[0],all[(i+7)%all.length][0],all[(i+12)%all.length][0]];opts.sort(()=>Math.random()-.5);$('quizArea').innerHTML=`<div class="emoji" style="font-size:90px">${item[2]}</div><div class="question">دي صورة إيه؟</div><div class="options">${opts.map(o=>`<button class="opt" onclick="check(this,'${o}','${item[0]}')">${o}</button>`).join('')}</div>`}
+let ctx,drawing=false;function initCanvas(){let c=$('draw');if(!c)return;c.width=c.clientWidth*2;c.height=500;ctx=c.getContext('2d');ctx.lineWidth=10;ctx.lineCap='round';function pos(e){let r=c.getBoundingClientRect(),t=e.touches?e.touches[0]:e;return{x:(t.clientX-r.left)*2,y:(t.clientY-r.top)*2}}c.onmousedown=c.ontouchstart=e=>{drawing=true;let p=pos(e);ctx.beginPath();ctx.moveTo(p.x,p.y)};c.onmousemove=c.ontouchmove=e=>{if(!drawing)return;e.preventDefault();let p=pos(e);ctx.lineTo(p.x,p.y);ctx.stroke()};c.onmouseup=c.onmouseleave=c.ontouchend=()=>drawing=false}function clearCanvas(){if(ctx)ctx.clearRect(0,0,9999,9999)}
+
+function mobileReady(){
+  document.body.classList.add('mobile-ready');
+  if(window.speechSynthesis){try{speechSynthesis.cancel()}catch(e){}}
+}
+['touchstart','click'].forEach(ev=>document.addEventListener(ev,mobileReady,{once:true,passive:true}));
+window.addEventListener('orientationchange',()=>setTimeout(()=>window.scrollTo(0,0),250));
+
+speechSynthesis.onvoiceschanged=()=>{};
+</script></body></html>
